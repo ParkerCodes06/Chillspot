@@ -1,0 +1,26 @@
+To move from "mock" to "real," we need to pick a home for your data. Based on your tech stack (React Native/Expo + Node.js), here is the high-level roadmap to handle the migration effectively.
+
+The Big Decision: Where does the data live?
+Given that Chillspot needs to be fast and handle real-time sentiment, you have two primary industry-standard paths for 2026:
+
+Option A: Supabase (Recommended for speed)
+
+Why: It’s more than just a database. It gives you built-in Auth, instant APIs, and real-time subscriptions out of the box. Since you are building a "vibe detection" app, having native real-time features will save you weeks of building WebSocket logic.
+
+Option B: Neon
+
+Why: It is pure, high-performance PostgreSQL. It’s excellent if you want to keep your backend strictly on your own Node/Express server and just want the best-in-class database-as-a-service with "branching" (like Git for your database).
+
+Phase 1: Preparation (What I need to see now)
+Before we start wiring up the code, let’s get your environment ready. To guide you properly, I need you to confirm the following:
+
+Which provider do you prefer? (If you aren't sure, I recommend Supabase for Chillspot because its "Realtime" feature is perfect for showing live vibes as votes come in).
+
+Environment Status: Do you have a GitHub repository for this project?
+
+Local vs. Cloud: Are you planning to keep your Node.js/Express server on a platform like Render/Railway, or are you interested in moving some of that logic to Edge Functions (serverless) to reduce costs?
+
+Visualization: The "Vibe" Flow
+To ensure you understand how the time-decay algorithm will interact with your database, here is how the data will flow when a user opens the app:
+
+What is your preference on the Database provider (Supabase vs. Neon), and are you currently using Git to manage your project versions?

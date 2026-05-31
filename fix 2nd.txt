@@ -1,0 +1,138 @@
+Task 2 — Full Explanation (What it actually does)
+
+Task 2 is a frontend state and UI rendering correction phase. It does not add new features — it fixes how your existing UI behaves so it reflects real application logic.
+
+1. Core Objective of Task 2
+
+To convert your UI from:
+
+“static layout with hardcoded conditions”
+
+into:
+
+“state-driven interactive interface”
+
+In simple terms:
+
+The app must respond to user actions properly
+The UI must change based on internal state
+Tabs must actually control what is displayed
+2. The Problem Task 2 Fixes
+
+Right now your app has this issue:
+
+❌ Broken tab system
+Map tab and List tab are not truly controlled
+You likely have hardcoded conditions like:
+true && styles.activeTab
+false && styles.activeTab
+Meaning:
+One tab is always active
+The other is never active
+UI does not respond to clicks properly
+❌ UI mismatch problem
+
+Even if both views exist:
+
+Map is always visible OR always default
+List is hidden OR never properly rendered
+
+So the app behaves like:
+
+“it looks interactive, but nothing actually changes”
+
+3. What Task 2 introduces
+3.1 UI State Control (activeTab)
+
+You introduce a single source of truth:
+
+activeTab = "map" | "list"
+
+This becomes the UI controller.
+
+3.2 Event-driven tab switching
+
+Each tab button now:
+
+updates state on press
+triggers UI re-render
+
+So instead of static UI:
+
+“click does nothing meaningful”
+
+Now:
+
+“click changes application state”
+
+3.3 Conditional rendering logic
+
+You explicitly control what is visible:
+
+If activeTab === "map" → show MapView only
+If activeTab === "list" → show FlatList only
+
+This is the core React pattern:
+
+state → UI output
+
+3.4 Styling becomes dynamic
+
+Active tab styling becomes dependent on state:
+
+active tab highlighted
+inactive tab normal
+
+So UI becomes:
+
+visually consistent with actual state
+
+4. What Task 2 fixes in user experience
+
+After Task 2:
+
+Before
+Tabs don’t behave correctly
+UI feels static or broken
+Users cannot switch views properly
+After
+Tabs behave like real app navigation
+Map and List switch instantly
+UI reflects user interaction correctly
+5. Why Task 2 is critical (engineering perspective)
+
+This is not cosmetic — it is foundational.
+
+Without Task 2:
+
+You cannot properly test voting
+You cannot validate API integration
+UI state becomes unreliable
+Debugging becomes impossible
+
+With Task 2:
+
+Frontend becomes predictable
+Feature testing becomes possible
+Backend integration can proceed cleanly
+6. What Task 2 is NOT
+
+To be clear:
+
+Task 2 does NOT:
+
+add backend logic
+add voting system improvements
+connect PostgreSQL
+add authentication
+improve scoring algorithm
+
+It is strictly:
+
+UI state correction + rendering control
+
+7. Final definition
+
+If you had to describe Task 2 in one sentence:
+
+Task 2 converts the Chillspot frontend from a static layout into a state-driven interface by implementing activeTab state management and conditional rendering for map and list views

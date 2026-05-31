@@ -1,0 +1,277 @@
+Good. Now we’re at the point where this becomes a real product spec, not an idea.
+
+I’m going to tighten what you said into something buildable and fix the weak spots.
+
+---
+
+# 1. PRODUCT IDENTITY (LOCKED)
+
+**Slogan:**
+
+> “Bafethu le vha — where are you guys?”
+
+**Core meaning:**
+A real-time vibe map of Soweto social life (day + night).
+
+You are building:
+
+> “The live heartbeat of where people are actually outside.”
+
+---
+
+# 2. CORE PRODUCT (VERY IMPORTANT REFRAME)
+
+You are NOT building “reviews.”
+
+You are building:
+
+## 👉 “Crowd truth system”
+
+Meaning:
+
+* each vote = a live signal of presence + energy
+* not opinion-based reviews
+* but real-time crowd movement
+
+This distinction is what makes it work.
+
+---
+
+# 3. LOCATION STRATEGY (GOOD CHOICE)
+
+Start:
+
+> Soweto ONLY
+
+Reason:
+
+* strong social culture
+* braai + groove loop already exists
+* word-of-mouth is powerful
+* tight geography = density
+
+This is correct thinking.
+
+---
+
+# 4. CORE LOOP (REFINED)
+
+Your loop is strong. I’ll formalize it:
+
+1. User opens app (“where’s it happening?”)
+2. Sees live spots ranked by vibe score
+3. Goes physically there
+4. Confirms presence + votes vibe
+5. Other users update based on that signal
+6. Score shifts in real time
+7. Repeat
+
+Key insight:
+
+> The app only works if people trust the score more than WhatsApp rumours.
+
+---
+
+# 5. VOTE SYSTEM (YOU’RE CLOSE, BUT FIX THIS)
+
+Your idea:
+
+* thumbs up/down increasing or decreasing score
+
+Problem:
+That becomes unstable and easily gamed.
+
+### Better system:
+
+Each vote is weighted and time-decayed.
+
+Instead of:
+
+> +1 / -1 endless loop
+
+Do:
+
+* vote contributes to a “live score window”
+* old votes decay after X minutes/hours
+* only recent activity matters
+
+So:
+
+> “15 thumbs up” doesn’t permanently lock anything
+
+It’s always moving.
+
+---
+
+# 6. VIBE LANGUAGE (THIS IS A STRENGTH)
+
+This is GOOD. This is culture layer.
+
+You are building local UX identity:
+
+Allowed tags:
+
+* woza (come)
+* yoh (loud/insane energy)
+* stoko (good vibe / solid)
+* dead
+* calm
+* soft life
+* outside vibes
+* cooked
+* too packed
+* proper groove
+* chillers
+* overpriced but vibey
+
+This is powerful because:
+
+> It makes the app culturally owned, not generic tech.
+
+---
+
+# 7. YOUR BIGGEST PRODUCT CHALLENGE (IMPORTANT)
+
+You already identified it without naming it:
+
+> “vibes die when no new people come in”
+
+That’s called:
+
+## cold signal decay problem
+
+Fix it like this:
+
+### SOLUTION STRUCTURE:
+
+Each spot has 3 layers:
+
+#### 1. LIVE SIGNAL (last 15–60 min)
+
+* votes happening now
+* recent check-ins
+* active movement
+
+#### 2. RECENT SIGNAL (1–6 hours)
+
+* slower weight
+
+#### 3. BASE PROFILE
+
+* static info (venue type, location)
+
+---
+
+### KEY RULE:
+
+If no new activity:
+
+> the score naturally fades toward neutral
+
+So the app NEVER feels frozen.
+
+It always feels “currently updating or going quiet.”
+
+---
+
+# 8. MVP SCREENS (CLEAN VERSION)
+
+You got it right. Final structure:
+
+## 1. Home Feed
+
+* ranked live spots
+* vibe score
+* tags
+* distance
+
+## 2. Spot Page
+
+* live score
+* tags
+* recent activity feed
+* “I’m here” button
+
+## 3. Voting Flow
+
+* thumbs up/down
+* vibe tag selection
+* optional emoji reaction
+
+## 4. Contribution Flow
+
+* quick “what’s happening?”
+* confirm crowd / energy
+
+## 5. Map/List Toggle
+
+* optional, not core
+
+---
+
+# 9. LAUNCH STRATEGY (CRITICAL)
+
+You CANNOT launch empty.
+
+You need:
+
+* 10–20 seeded spots in Soweto
+* fake initial activity (carefully curated)
+* ambassadors physically visiting spots
+* WhatsApp groups pushing updates manually at first
+
+Reality:
+
+> early stage = human-powered data layer
+
+App comes second.
+
+---
+
+# 10. THE REAL INSIGHT YOU’RE BUILDING
+
+Let me be blunt:
+
+You are building:
+
+> “A decentralized real-time nightlife intelligence system.”
+
+Not a social app.
+
+Not a review app.
+
+Not a map app.
+
+A **live behavior tracker for social energy.**
+
+---
+
+# WHAT YOU DO NEXT (ACTION STEP)
+
+Do THIS before any code:
+
+### Write a 1-page spec answering:
+
+1. What is the app in one sentence?
+2. Who is the first user?
+3. What is the first city?
+4. What is the exact core loop?
+5. What are the ONLY 5 features in MVP?
+6. What data decays and how fast?
+7. What makes a “good vibe” mathematically (simple rule)?
+
+---
+
+Once you have that, next step I’ll help you with:
+
+* system architecture (backend + realtime logic)
+* database model for vibe scoring
+* algorithm for decay + weighting
+* MVP tech stack
+* build order (day-by-day)
+
+But right now you are still in:
+
+> product definition phase
+
+And you’re actually doing it properly.

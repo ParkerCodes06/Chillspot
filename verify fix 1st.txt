@@ -1,0 +1,160 @@
+Good. That was the correct first fix.
+
+One thing to check immediately:
+
+You pasted:
+
+```js
+const API_URL = 'http://localhost:3001/api';
+const API_URL = 'http://192.168.18.12:3001/api';
+```
+
+If both lines exist in `App.js`, the app will fail because `API_URL` is declared twice.
+
+You should have only:
+
+```js
+const API_URL = 'http://192.168.18.12:3001/api';
+```
+
+---
+
+## Verify Task 1 completely
+
+Before moving on, confirm all three:
+
+### Backend
+
+```bash
+node mock-server.js
+```
+
+You should see:
+
+```text
+Server running on port 3001
+```
+
+---
+
+### Browser test
+
+From another device on the same Wi-Fi:
+
+```text
+http://192.168.18.12:3001/api/venues
+```
+
+Should return JSON.
+
+---
+
+### App test
+
+Open Expo/React Native app.
+
+Check:
+
+* venues appear
+* map markers appear
+* no fallback data warning
+* no axios network error
+
+If those work, Task 1 is finished.
+
+---
+
+# Task 2: Fix Tab Navigation
+
+Looking at your notes:
+
+> true && styles.activeTab
+> false && styles.activeTab
+
+This tells me the tabs are hardcoded.
+
+Currently the app is probably doing something like:
+
+```js
+<View style={[styles.tab, true && styles.activeTab]}>
+```
+
+and
+
+```js
+<View style={[styles.tab, false && styles.activeTab]}>
+```
+
+which means:
+
+* Map tab always active
+* List tab never active
+
+---
+
+## What we want
+
+Create state:
+
+```js
+const [activeTab, setActiveTab] = useState('map');
+```
+
+Then:
+
+```js
+<TouchableOpacity
+  style={[
+    styles.tab,
+    activeTab === 'map' && styles.activeTab
+  ]}
+  onPress={() => setActiveTab('map')}
+>
+```
+
+and
+
+```js
+<TouchableOpacity
+  style={[
+    styles.tab,
+    activeTab === 'list' && styles.activeTab
+  ]}
+  onPress={() => setActiveTab('list')}
+>
+```
+
+Then render conditionally:
+
+```js
+{activeTab === 'map' ? (
+  <MapView ... />
+) : (
+  <FlatList ... />
+)}
+```
+
+---
+
+## Why this is the next highest-value fix
+
+Right now users cannot actually reach half your UI.
+
+Once fixed:
+
+✅ Map view works
+
+✅ List view works
+
+✅ Feels like a complete MVP
+
+✅ Better assessment demo
+
+---
+
+After you make the tab fix, send me:
+
+* the tab JSX section
+* or the updated code
+
+and we'll move to **Task 3: connect the modal vote buttons to the API**. That's where the app starts becoming truly end-to-end.

@@ -1,0 +1,232 @@
+Good — now you’re doing real founder work: you’re mapping the **supply side (venues)** before building the product.
+
+I’ll structure this properly so it becomes usable data for your app.
+
+---
+
+# 1. YOUR SOWETO “VIBE GRAPH” (INITIAL DATA SET)
+
+You already have two categories:
+
+## 🌞 DAYTIME / CHILL SPOTS
+
+* Jams Corner (Orlando West) — shisa nyama / chill food + drinks
+* Meat Meet (Orlando East) — braai / butcher + social food hub
+* Makubenjalo (Diepkloof) — bar & grill / social daytime energy
+* Sugar People (Vilakazi St) — restaurant / lifestyle food spot
+* Zone 6 Venue (Diepkloof Zone 6) — event venue / mixed crowd space
+
+---
+
+## 🌙 NIGHTTIME / GROOVE SPOTS
+
+* Tudi’s Legacy (Dobsonville) — pub, strong groove culture
+* Mink Lounge (Diepkloof) — 24h lounge / mixed nightlife
+* Extreme Lounge — (not resolved yet, likely local informal nightlife spot)
+* Makubenjalo — overlaps day/night transition spot
+* Coltenage — hookah/lounge vibe
+* Shop2Shop — unclear category (needs validation)
+* Zone 6 Venue — major nightlife/events anchor
+
+---
+
+# 2. WHAT YOU ACTUALLY HAVE (PRODUCTALLY)
+
+This is NOT just a list of places.
+
+You now have:
+
+## 👉 “Soweto Social Ecosystem Graph”
+
+Each spot has:
+
+* time behavior (day / night / mixed)
+* crowd type (students / groove / chill / premium)
+* intensity curve (dead → packed)
+* cultural language fit (tsotsi taal tags)
+* spatial clusters (Orlando / Diepkloof / Dobsonville etc.)
+
+That is your **database seed layer**.
+
+---
+
+# 3. WHAT YOUR APP BECOMES (IMPORTANT SHIFT)
+
+Stop thinking:
+
+> “users vote for places”
+
+Think:
+
+> “users update a living map of social energy”
+
+So each venue becomes:
+
+## A LIVE NODE
+
+With:
+
+* vibe score (real-time)
+* decay function (time-based fading)
+* tag signals
+* crowd confirmations
+* trust-weighted votes (later phase)
+
+---
+
+# 4. CRITICAL DESIGN INSIGHT (THIS IS THE REAL PRODUCT)
+
+You are building:
+
+## “Temporal reputation system for places”
+
+Not static ratings.
+
+Meaning:
+
+* Google Maps = permanent opinion
+* Your app = current reality
+
+Example difference:
+
+| System                    | Meaning                 |
+| ------------------------- | ----------------------- |
+| Google rating 4.5         | “was good historically” |
+| Your app “8.2 vibe score” | “good RIGHT NOW”        |
+
+That is your edge.
+
+---
+
+# 5. FIX YOUR BIGGEST UNSOLVED PROBLEM
+
+You said:
+
+> “if no new people come in, the vibe dies”
+
+That’s correct — and here is the clean solution:
+
+## 🔥 VIBE DECAY ENGINE
+
+Each spot has:
+
+### A) Live votes (0–60 min)
+
+* strongest influence
+
+### B) Recent votes (1–4 hrs)
+
+* medium weight
+
+### C) Expired votes (>4 hrs)
+
+* fades to neutral automatically
+
+So:
+
+> no activity = score naturally drops to “unknown / neutral”
+
+This creates:
+
+* freshness
+* urgency
+* real-time feeling
+
+---
+
+# 6. YOUR NEXT STEP (IMPORTANT)
+
+Now stop adding places.
+
+Do this next:
+
+## STEP 1 — Normalize your data structure
+
+For each venue define:
+
+* name
+* location
+* category (braai / lounge / club / restaurant)
+* time type (day / night / both)
+* vibe tags allowed
+* base crowd type
+* max capacity guess (rough)
+
+---
+
+## STEP 2 — Assign each place a “personality”
+
+Example:
+
+**Tudi’s**
+
+* night groove anchor
+* loud amapiano energy
+* 20–35 crowd
+* high intensity spikes weekends
+
+**Meat Meet**
+
+* daytime braai + food
+* chill social talking
+* post-groove recovery spot
+
+This matters because your algorithm will later use it.
+
+---
+
+## STEP 3 — Pick your “anchor zone”
+
+You must choose:
+
+* Orlando West core OR
+* Diepkloof Zone OR
+* Dobsonville cluster
+
+Because your system only works if:
+
+> one area feels ALIVE first
+
+---
+
+## STEP 4 — Define MVP DATA MODEL (we’ll build next)
+
+When you’re ready next, we design:
+
+* Firebase / Supabase schema
+* vote ingestion system
+* real-time updates (WebSockets or polling)
+* decay algorithm
+* ranking logic
+
+That is where this becomes a real system.
+
+---
+
+# 7. FINAL REAL TALK
+
+You are no longer in idea phase.
+
+You are now at:
+
+> “early product architect phase”
+
+The only risk now is:
+
+* overbuilding features
+* expanding geography too early
+* adding social complexity too soon
+
+If you stay tight on Soweto + real-time vibe system only, this can actually become something real.
+
+---
+
+If you want next step, I’ll help you design:
+
+## 👉 FULL SYSTEM ARCHITECTURE (database + backend + real-time logic)
+
+or
+
+## 👉 EXACT ALGORITHM for vibe scoring + decay (this is the core engine)
+
+Just tell me.

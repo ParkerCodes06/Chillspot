@@ -1,0 +1,98 @@
+Task 1: Fix Frontend ↔ Backend Connection
+
+You already have:
+
+Working mock server
+Working frontend UI
+Working API endpoints
+
+But:
+
+const API_URL = 'http://localhost:3001/api'
+
+is wrong for React Native on a device/emulator.
+
+Why it breaks
+
+When React Native runs:
+
+localhost
+
+means:
+
+the phone itself
+
+not your computer.
+
+So the app tries:
+
+Phone -> localhost:3001
+
+instead of:
+
+Phone -> Your PC -> port 3001
+What to do
+
+Find your PC's LAN IP.
+
+Open cmd:
+
+ipconfig
+
+Look for:
+
+IPv4 Address
+
+Example:
+
+192.168.1.105
+
+Then change:
+
+const API_URL = 'http://localhost:3001/api';
+
+to:
+
+const API_URL = 'http://192.168.1.105:3001/api';
+
+using your actual IP.
+
+Test
+
+Start mock server:
+
+node mock-server.js
+
+Expected:
+
+Server running on port 3001
+
+Then from another machine/browser:
+
+http://192.168.1.105:3001/api/venues
+
+C:\Users\Parker>ipconfig
+
+Windows IP Configuration
+
+
+Ethernet adapter Ethernet:
+
+   Connection-specific DNS Suffix  . :
+   IPv6 Address. . . . . . . . . . . : 2c0f:f4c0:1d97:6854::4
+   IPv6 Address. . . . . . . . . . . : 2c0f:f4c0:1d97:6854:67dd:9c17:a7b0:127f
+   Temporary IPv6 Address. . . . . . : 2c0f:f4c0:1d97:6854:b555:a584:8f38:34af
+   Temporary IPv6 Address. . . . . . : 2c0f:f4c0:1d97:6854:dc3b:f39a:2f70:930b
+   Link-local IPv6 Address . . . . . : fe80::540f:ac7d:e3d5:bc55%24
+   IPv4 Address. . . . . . . . . . . : 192.168.18.12
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Default Gateway . . . . . . . . . : fe80::1%24
+                                       192.168.18.1
+
+Ethernet adapter Ethernet 4:
+
+   Connection-specific DNS Suffix  . :
+   Link-local IPv6 Address . . . . . : fe80::7d9e:3c1d:e1ee:426b%9
+   IPv4 Address. . . . . . . . . . . : 192.168.56.1
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Default Gateway . . . . . . . . . :

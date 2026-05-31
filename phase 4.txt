@@ -1,0 +1,135 @@
+Good. This is the part that actually makes or breaks the product: the **system design + scoring engine**. If this is weak, the app becomes just another “ratings app”. If it’s strong, it becomes real-time social infrastructure.
+
+I’ll keep this tight and implementable.
+
+---
+
+# 1. SYSTEM ARCHITECTURE (MVP LEVEL)
+
+You do NOT need complex infrastructure.
+
+Start with:
+
+## Frontend
+
+* React Native (mobile first)
+* or Expo (faster MVP)
+
+## Backend
+
+* Supabase (BEST choice for speed)
+
+  * Postgres database
+  * Auth
+  * Real-time subscriptions
+
+Alternative: Firebase (but Supabase is cleaner for analytics + scoring)
+
+---
+
+## Core tables (DATA MODEL)
+
+### 1. venues
+
+```
+id
+name
+location (lat, lng)
+area (Soweto cluster)
+type (braai / lounge / club / restaurant)
+time_profile (day / night / mixed)
+created_at
+```
+
+---
+
+### 2. votes
+
+```
+id
+venue_id
+user_id
+vote_type (up / down)
+vibe_tag (optional enum)
+created_at
+```
+
+---
+
+### 3. check_ins (VERY IMPORTANT later)
+
+```
+id
+venue_id
+user_id
+timestamp
+```
+
+This becomes your “truth signal” layer later.
+
+---
+
+### 4. venue_score_cache (performance layer)
+
+```
+venue_id
+live_score
+updated_at
+```
+
+You don’t calculate everything on frontend — backend maintains it.
+
+---
+
+# 2. CORE ENGINE: VIBE SCORE SYSTEM
+
+This is your product.
+
+Forget likes. You need a **time-decayed weighted scoring system**.
+
+---
+
+# 3. SCORING MODEL (CORE LOGIC)
+
+Each vote contributes:
+
+## Base values:
+
+* upvote = +1
+* downvote = -1
+
+BUT raw sum is NOT enough.
+
+We apply 3 modifiers:
+
+---
+
+# (A) TIME DECAY FUNCTION
+
+Older votes lose weight.
+
+Let:
+
+genui{"math_block_widget_always_prefetch_v2":{"content":"w(t)=e^{-\lambda t}"}}
+
+Where:
+
+* t = time since vote (hours)
+* λ = decay rate (you control freshness)
+
+### Practical interpretation:
+
+* 0–1 hour votes = strong influence
+* 1–4 hours = medium
+* 4+ hours = almost irrelevant
+
+This makes the app feel “live”.
+
+---
+
+# (B) CROWD CONFIDENCE BOOST (optional but powerful)
+
+If many users vote in a short window:
+
+Combine everything:
+

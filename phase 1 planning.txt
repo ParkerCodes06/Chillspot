@@ -1,0 +1,354 @@
+Good. That’s exactly the right stage to slow down and architect properly before touching code.
+
+Right now your biggest risk is not technical failure.
+It’s building too many features before locking the core behavior.
+
+So we define this in layers.
+
+---
+
+# CORE QUESTION
+
+Before anything else:
+
+## What is the ONE action the app must make users do repeatedly?
+
+If we strip everything away, I think it is:
+
+> “Open the app before going out.”
+
+That becomes the entire product philosophy.
+
+Not chatting.
+Not posting selfies.
+Not becoming Instagram.
+
+Just:
+
+> “Where’s the vibe right now?”
+
+If that behavior becomes habitual, the app wins.
+
+---
+
+# PHASE 0 — DEFINE THE CORE EXPERIENCE
+
+Before features.
+
+We define:
+
+* who it’s for
+* what emotional problem it solves
+* what the loop is
+
+---
+
+## The emotional problem
+
+This is IMPORTANT.
+
+The app is NOT solving maps/navigation.
+
+It’s solving:
+
+* boredom
+* uncertainty
+* FOMO
+* wasting money going to dead places
+* lack of social coordination
+* not knowing where your people are
+
+That emotional layer matters.
+
+---
+
+# PHASE 1 — MVP (Minimum Viable Product)
+
+This phase is:
+
+## “Can strangers reliably detect active vibes?”
+
+NOT:
+
+* monetization
+* scaling
+* AI
+* social networking
+* creator economy
+
+Just live vibe validation.
+
+---
+
+# MVP FEATURES ONLY
+
+## 1. Spot Feed
+
+Main screen.
+
+Shows nearby/popular spots.
+
+Each card:
+
+* venue name
+* vibe score
+* live activity level
+* tags
+* current crowd mood
+
+Example:
+
+> Rockets Bryanston
+> 🔥 412 live vibes
+> “Amapiano / packed / premium / loud”
+
+---
+
+## 2. Live Voting
+
+THIS is the engine.
+
+Simple reactions:
+
+* Dead
+* Chill
+* Vibing
+* Lit
+* Overpacked
+* Good music
+* Good food
+* Safe
+* Expensive
+
+Fast interaction matters.
+
+No long reviews.
+
+You want:
+2-second contribution.
+
+---
+
+## 3. Time Decay System
+
+Critical feature.
+
+Votes should decay over time.
+
+Because:
+
+* a place packed at 2PM means nothing at 11PM
+
+So:
+recent activity matters more.
+
+This is a huge part of the app’s intelligence.
+
+---
+
+## 4. Location Radius
+
+User opens app:
+
+* sees nearby active places
+* maybe 5km–20km range
+
+You’re not building Google Maps.
+You’re building “social radar.”
+
+---
+
+## 5. Mood Tags
+
+Very important.
+
+People don’t always want:
+
+* clubs
+* loud environments
+
+Tags:
+
+* chill
+* braai vibes
+* deep house
+* student crowd
+* date spot
+* rooftop
+* car meet
+* live DJ
+* sports viewing
+* networking
+* Sunday vibes
+
+This becomes part of the app’s identity.
+
+---
+
+# THINGS YOU SHOULD NOT BUILD EARLY
+
+Avoid:
+
+* DMs
+* stories
+* follower systems
+* complicated profiles
+* livestreaming
+* marketplace
+* creator payouts
+* ads
+* music streaming
+* event ticketing
+
+These destroy focus.
+
+---
+
+# PHASE 2 — DENSITY STRATEGY
+
+This phase matters more than coding.
+
+Because these apps die without concentrated activity.
+
+You need:
+
+## one hyperactive area first
+
+Examples:
+
+* Braamfontein
+* Pretoria student zones
+* Sandton nightlife
+* Cape Town nightlife strip
+
+Don’t launch nationally.
+
+Own one ecosystem.
+
+---
+
+# PHASE 3 — TRUST SYSTEM
+
+You’ll eventually need anti-fake systems.
+
+Because venues will manipulate votes.
+
+People will spam:
+
+> “lit lit lit”
+
+So later:
+
+* trusted users
+* consistency scoring
+* verified contributors
+* real presence detection
+* reputation weighting
+
+But NOT initially.
+
+---
+
+# PHASE 4 — NETWORK EFFECTS
+
+This is where it gets dangerous/good.
+
+Because eventually:
+people contribute because:
+
+* they influence movement
+* they feel culturally tapped in
+* they become “vibe scouts”
+
+This is where community starts forming naturally.
+
+---
+
+# PHASE 5 — MONETIZATION
+
+NOT NOW.
+
+But later:
+
+* promoted venues
+* premium placement
+* nightlife analytics
+* trend dashboards
+* event promotion
+* verified venue accounts
+* live occupancy data
+* partnerships
+
+Venues would pay if your app actually moves people.
+
+---
+
+# IMPORTANT PRODUCT DECISION
+
+You need to decide this EARLY:
+
+## Is this:
+
+### A. Nightlife-focused?
+
+OR
+
+### B. General social vibe discovery?
+
+Huge difference.
+
+Because:
+Nightlife focus:
+
+* easier branding
+* easier virality
+* clearer audience
+* stronger culture
+
+General hangout:
+
+* broader market
+* harder positioning
+* slower identity formation
+
+Personally?
+I’d start nightlife/chill culture first.
+Then expand later.
+
+Focused products grow faster.
+
+---
+
+# YOUR REAL MOAT
+
+Not the app.
+
+The DATA.
+
+Over time you’ll know:
+
+* where people move
+* peak vibes
+* trend patterns
+* music influence
+* neighborhood energy
+* venue quality consistency
+
+That becomes powerful if scaled.
+
+---
+
+# FINAL THING
+
+Your biggest challenge is NOT technical.
+
+It’s:
+
+## behavior design
+
+You need people to instinctively think:
+
+> “Check the app before going out.”
+
+If you achieve THAT:
+you have something real.
